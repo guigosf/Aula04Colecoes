@@ -1,0 +1,14 @@
+D:\guilherme\ds\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.exe
+D:\guilherme\ds\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.deps.json
+D:\guilherme\ds\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.runtimeconfig.json
+D:\guilherme\ds\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.dll
+D:\guilherme\ds\Aula04Colecoes\bin\Debug\net10.0\Aula04Colecoes.pdb
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.GeneratedMSBuildEditorConfig.editorconfig
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfoInputs.cache
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.AssemblyInfo.cs
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.csproj.CoreCompileInputs.cache
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.dll
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\refint\Aula04Colecoes.dll
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.pdb
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\Aula04Colecoes.genruntimeconfig.cache
+D:\guilherme\ds\Aula04Colecoes\obj\Debug\net10.0\ref\Aula04Colecoes.dll
